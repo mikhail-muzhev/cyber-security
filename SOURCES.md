@@ -180,8 +180,16 @@
 
 | Источник | Разделы |
 |---|:-:|
+| [Apple: App security on a Mac](https://support.apple.com/guide/deployment/app-security-on-a-mac-dep323ab8aa3/web) | [macOS](threats/macos-malware.md) |
+| [Apple: Safely open apps on your Mac](https://support.apple.com/en-us/102445) | [macOS](threats/macos-malware.md) |
+| [ESET: DazzleSpy](https://welivesecurity.com/2022/01/25/watering-hole-deploys-new-macos-malware-dazzlespy-asia/) | [macOS](threats/macos-malware.md) |
+| [ESET: цепочка поставок 3CX](https://welivesecurity.com/2023/04/20/linux-malware-strengthens-links-lazarus-3cx-supply-chain-attack) | [macOS](threats/macos-malware.md) |
+| [Malwarebytes: Atomic Stealer и поддельные обновления](https://malwarebytes.com/blog/threat-intel/2023/11/atomic-stealer-distributed-to-mac-users-via-fake-browser-updates/) | [macOS](threats/macos-malware.md) |
+| [Malwarebytes: Atomic Stealer и вредоносная реклама](https://malwarebytes.com/blog/threat-intel/2023/09/atomic-macos-stealer-delivered-via-malvertising/) | [macOS](threats/macos-malware.md) |
+| [Red Canary: Silver Sparrow](https://redcanary.com/blog/clipping-silver-sparrows-wings/) | [macOS](threats/macos-malware.md) |
+| [Unit 42: KeRanger](https://unit42.paloaltonetworks.com/new-os-x-ransomware-keranger-infected-transmission-bittorrent-client-installer/) | [macOS](threats/macos-malware.md) |
 | [23andMe: Addressing Data Security Concerns](https://blog.23andme.com/articles/addressing-data-security-concerns) | [3](threats/03-credentials.md) |
-| [Apple: About Lockdown Mode](https://support.apple.com/en-us/105120) | [10](threats/10-mobile-iot.md) |
+| [Apple: About Lockdown Mode](https://support.apple.com/en-us/105120) | [10](threats/10-mobile-iot.md), [macOS](threats/macos-malware.md) |
 | [AWS: Shared Responsibility Model](https://aws.amazon.com/compliance/shared-responsibility-model/) | [9](threats/09-cloud.md) |
 | [Cloudflare Learning Center (на русском)](https://www.cloudflare.com/ru-ru/learning/) | [4](threats/04-network.md) |
 | [Cloudflare: Что такое DDoS-атака?](https://www.cloudflare.com/ru-ru/learning/ddos/what-is-a-ddos-attack/) | [4](threats/04-network.md) |
@@ -209,6 +217,8 @@
 
 | Источник | Разделы |
 |---|:-:|
+| [Objective-See: Silver Sparrow](https://objective-see.org/blog/blog_0x6B.html) | [macOS](threats/macos-malware.md) |
+| [Objective-See: заражённое приложение 3CX](https://objective-see.org/blog/blog_0x73.html) | [macOS](threats/macos-malware.md) |
 | [Alex Birsan: Dependency Confusion](https://medium.com/@alex.birsan/dependency-confusion-4a5d60fec610) | [6](threats/06-supply-chain.md) |
 | [Amnesty International: Forensic Methodology Report (Pegasus)](https://www.amnesty.org/en/latest/research/2021/07/forensic-methodology-report-how-to-catch-nso-groups-pegasus/) | [10](threats/10-mobile-iot.md) |
 | [CERT/SEI Carnegie Mellon: Common Sense Guide to Mitigating Insider Threats, 7th ed.](https://insights.sei.cmu.edu/library/common-sense-guide-to-mitigating-insider-threats-seventh-edition/) | [7](threats/07-insiders.md) |
