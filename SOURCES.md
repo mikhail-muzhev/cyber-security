@@ -246,6 +246,19 @@
 | **OpenBSD** — [Платформы](https://www.openbsd.org/plat.html) · [Настройки по умолчанию](https://www.openbsd.org/security.html) · [Фильтр сетевых соединений PF](https://www.openbsd.org/faq/pf/) | [Защита · ОС](protection/secure-os.md) |
 | **KasperskyOS** — [Примеры устройств](https://os.kaspersky.ru/) · [Изоляция компонентов](https://os.kaspersky.ru/technologies/microkernel/) | [Защита · ОС](protection/secure-os.md) |
 
+### Российские ОС, Debian и Ubuntu
+
+| Источник | Разделы |
+|---|:-:|
+| **Debian** — [AppArmor](https://wiki.debian.org/AppArmor/HowToUse) · [SELinux с уровнями доступа](https://packages.debian.org/en/stable/admin/selinux-policy-mls) · [IMA](https://packages.debian.org/en/stable/utils/ima-evm-utils) · [Проверка при установке](https://manpages.debian.org/trixie/apt/apt-secure.8.en.html) | [Сравнение ОС](protection/os-comparison.md) |
+| **Ubuntu** — [Профили AppArmor](https://ubuntu.com/os/docs/latest/how-to/security/apparmor/) · [Сертификация Common Criteria](https://ubuntu.com/security/cc) | [Сравнение ОС](protection/os-comparison.md) |
+| **Linux** — [Очистка памяти при освобождении, параметр init_on_free](https://docs.kernel.org/admin-guide/kernel-parameters.html) | [Сравнение ОС](protection/os-comparison.md) |
+| **Astra Linux** — [PARSEC и ядро](https://docs.astralinux.ru/latest/szi/api/info/) · [Установка 1.8.3, с. 35–36](https://wiki.astralinux.ru/download/attachments/371802537/1.8.3_Ruk_admin_2_Installation.pdf?api=v2#page=36) · [Сертификация 1.8](https://astralinux.ru/press-center/podtverzhdena-sovmestimost-servera-delta-serval-6-i-astra-linux-server/) | [Сравнение ОС](protection/os-comparison.md) |
+| **РЕД ОС** — [Сборка и хранение пакетов](https://redos.red-soft.ru/product/red-os/) · [Сертификация версии 8](https://redos.red-soft.ru/about/news/novosti/red-os-8-sertifitsirovana-fstek-rossii/) | [Сравнение ОС](protection/os-comparison.md) |
+| **Альт** — [Система управления Alterator](https://www.basealt.ru/booklet) · [Руководство по защите, с. 86](https://www.basealt.ru/fileadmin/user_upload/manual/lknv.11100-01-99-03-rukovodstvo-po-ksz.pdf#page=86) | [Сравнение ОС](protection/os-comparison.md) |
+| **ОС Аврора** — [Сертификат № 4220](https://www.omp.ru/tpost/rir529c6z1-fstek-rossii-prodlila-sertifikat-na-os-a) | [Сравнение ОС](protection/os-comparison.md) |
+| **KasperskyOS** — [Результаты сертификации](https://os.kaspersky.ru/soczialnye-seti/bezopasnost-na-urovne/) | [Сравнение ОС](protection/os-comparison.md) |
+
 ## СМИ
 
 | Источник | Разделы |
