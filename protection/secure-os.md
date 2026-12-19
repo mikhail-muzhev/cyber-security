@@ -25,6 +25,10 @@
 
 ## Источники
 
+- **Astra Linux Special Edition** — [Варианты применения](https://astralinux.ru/products/astra-linux-special-edition/) · [Доступ по меткам](https://docs.astralinux.ru/latest/szi/szi/mac/) · [Ограничения для администратора](https://docs.astralinux.ru/latest/szi/szi/mic/)
+- **РЕД ОС 8** — [Настройки после установки](https://redos.red-soft.ru/base/redos-8_0/8_0-install/8_0-after-install/) · [Проверка программ при запуске](https://redos.red-soft.ru/base/redos-8_0/8_0-security/8_0-ima-gost/)
+- **Альт СП** — [Варианты установки и встроенные средства защиты](https://www.basealt.ru/altsp)
+- **ОС Аврора** — [Поддерживаемые устройства](https://auroraos.ru/devices) · [Проверка приложений](https://auroraos.ru/aurora_security)
 - **Qubes OS** — [Изоляция и одноразовые среды](https://doc.qubes-os.org/en/latest/introduction/intro.html) · [Требования к компьютеру](https://doc.qubes-os.org/en/latest/user/hardware/system-requirements.html)
 - **Tails** — [Работа с флешки и хранение данных](https://tails.net/about/index.en.html) · [Совместимость](https://tails.net/doc/about/requirements/index.en.html)
 - **Whonix** — [Варианты установки](https://www.whonix.org/wiki/About) · [Устройство двух виртуальных машин](https://www.whonix.org/wiki/Technical_Introduction)
