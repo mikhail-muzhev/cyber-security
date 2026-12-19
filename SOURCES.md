@@ -259,6 +259,40 @@
 | **ОС Аврора** — [Сертификат № 4220](https://www.omp.ru/tpost/rir529c6z1-fstek-rossii-prodlila-sertifikat-na-os-a) | [Сравнение ОС](protection/os-comparison.md) |
 | **KasperskyOS** — [Результаты сертификации](https://os.kaspersky.ru/soczialnye-seti/bezopasnost-na-urovne/) | [Сравнение ОС](protection/os-comparison.md) |
 
+### Сроки обновления ОС
+
+| Источник | Разделы |
+|---|:-:|
+| **ФСТЭК** — [Приказ № 55, пп. 71–75](https://sudact.ru/law/prikaz-fstek-rossii-ot-03042018-n-55/polozhenie-o-sisteme-sertifikatsii-sredstv/iii/vnesenie-izmenenii-v-sertifitsirovannoe-sredstvo/) · [Изменения 2026 года](https://www.consultant.ru/law/hotdocs/93727.html) | [Сроки обновлений](protection/update-timing.md) |
+| **Порядок обновления** — [Astra Linux SE](https://docs.astralinux.ru/latest/guide/compound/repo/) · [РЕД ОС](https://redos.red-soft.ru/support/secure/) · [Альт СП](https://www.basealt.ru/altsp) | [Сроки обновлений](protection/update-timing.md) |
+| **Firefox** — [Mozilla MFSA 2024-51](https://www.mozilla.org/en-US/security/advisories/mfsa2024-51/) · [БДУ 2024-07929 через CIRCL](https://vulnerability.circl.lu/vuln/CVE-2024-9680?page=1) | [Сроки обновлений](protection/update-timing.md) |
+| **sudo** — [Публикация и версии Ubuntu](https://ubuntu.com/security/CVE-2025-32463) · [Оценки в NVD](https://nvd.nist.gov/vuln/detail/cve-2025-32463) | [Сроки обновлений](protection/update-timing.md) |
+| **OpenSSL** — [Релиз OpenSSL](https://openssl-library.org/news/openssl-3.6-notes/) · [Оценки в NVD](https://nvd.nist.gov/vuln/detail/cve-2025-15467) · [БДУ 2026-00890 через SECURITM](https://service.securitm.ru/vm/vulnerability/fstec/show/BDU%3A2026-00890) | [Сроки обновлений](protection/update-timing.md) |
+| **Debian 12** — [DSA-5788-1](https://www.debian.org/security/2024/dsa-5788) · [sudo в bookworm](https://security-tracker.debian.org/tracker/CVE-2025-32463) · [DSA-6113-1](https://lists.debian.org/debian-security-announce/2026/msg00022.html) | [Сроки обновлений](protection/update-timing.md) |
+| **Ubuntu** — [USN-7065-1](https://ubuntu.com/security/notices/USN-7065-1) · [USN-7604-1](https://ubuntu.com/security/notices/USN-7604-1) · [USN-7980-1 в карточке Ubuntu](https://ubuntu.com/security/CVE-2025-15467) | [Сроки обновлений](protection/update-timing.md) |
+| **РЕД ОС 7.3** — [Firefox](https://redos.red-soft.ru/support/secure/uyazvimosti/mnozhestvennye-uyazvimosti-firefox-cve-2024-11694-cve-2024-9680/) · [sudo](https://redos.red-soft.ru/support/secure/uyazvimosti/mnozhestvennye-uyazvimosti-sudo-cve-2025-32463-cve-2025-32462/) · [OpenSSL 3](https://redos.red-soft.ru/support/secure/uyazvimosti/uyazvimost-openssl3-cve-2025-15467-7.3/) | [Сроки обновлений](protection/update-timing.md) |
+| **Альт СП 10** — [Firefox в c10f1](https://cve.basealt.ru/tag/bdu2024-07929.html) · [sudo в c10f2](https://cve.basealt.ru/report-02072025-c10f2-c9f2.html) | [Сроки обновлений](protection/update-timing.md) |
+| **Astra Linux SE** — [Каталог бюллетеней](https://astra.ru/support/security-bulletins/) · [Протокол для 1.8.1.UU.2](https://astra.ru/upload/parser_jira/certs/cert_se18_rdy-28446.pdf#page=2) · [Протокол для 1.8.5](https://astra.ru/upload/parser_jira/certs/Prot_se18_rdy-32773.pdf#page=1) | [Сроки обновлений](protection/update-timing.md) |
+| **Термины** — [CVE Program](https://www.cve.org/About/Overview) · [FIRST, шкала CVSS](https://www.first.org/cvss/v3.1/specification-document) | [Сроки обновлений](protection/update-timing.md) |
+
+### Сравнение редакций ОС
+
+В [таблицах исследования](protection/update-editions-data.md) каждая дата ведёт к соответствующей записи. Ниже перечислены архивы, из которых взяты данные, и документы о редакциях.
+
+| Источник | Разделы |
+|---|---|
+| [CVE Program, архив записей](https://github.com/CVEProject/cvelistV5) · [Журнал Debian DSA](https://salsa.debian.org/security-tracker-team/security-tracker/-/blob/master/data/DSA/list) · [Ubuntu USN](https://ubuntu.com/security/notices) | [Сроки по общим CVE](protection/update-editions.md#сроки-сообщений-по-одним-и-тем-же-cve) |
+| [Ветки «Альта»](https://errata.altlinux.org/branches/) · [Исправления за 2026 год](https://errata.altlinux.org/index/2026) · [Сборки](https://packages.altlinux.org/) · [Рассылка p10](https://lists.altlinux.org/pipermail/sisyphus-cybertalk/) · [Отчёты c10f2](https://cve.basealt.ru/tag/c10f2.html) | [Восемь пар выпусков](protection/update-editions-data.md#восемь-пар-выпусков-альта) |
+| [Редакции РЕД ОС](https://redos.red-soft.ru/base/update/version-and-term/) · [Каналы обновлений](https://redos.red-soft.ru/base/update/notification-about-updates-sert-redos/) | [Индексы репозиториев и контрольные суммы](protection/update-editions-data.md#проверка-журналов-ред-ос) |
+| [Поддержка Astra Linux Common Edition](https://dev.astra.ru/products/astra-linux) · [Бюллетень 1.7](https://wiki.astralinux.ru/astra-linux-se17-bulletin-2026-0616SE17HF) · [Бюллетень 1.8.7](https://wiki.astralinux.ru/astra-linux-se18-bulletin-2026-1029SE18) · [Данные БДУ через CIRCL](https://vulnerability.circl.lu/vuln/CVE-2026-23918?page=0) | [Astra Linux](protection/update-editions.md#astra-linux) |
+
+### Даты сборки РЕД ОС
+
+| Источник | Разделы |
+|---|---|
+| [Теги RPM](https://rpm.org/docs/latest/manual/tags) · [Поля даты сборки и изменения файла в метаданных RPM](https://docs.pulpproject.org/pulp_rpm_client/RpmPackageResponse/) | [Методика](protection/redos-builds.md#источники-и-способ-проверки) |
+| [Зеркала РЕД ОС](https://redos.red-soft.ru/base/redos-7_3/7_3-administation/7_3-repo/7_3-create-repo/) · [Порядок публикации обновлений](https://redos.red-soft.ru/base/update/notification-about-updates-sert-redos/) · [Индексы и журналы](protection/update-editions-data.md#проверка-журналов-ред-ос) | [Все 28 файлов RPM](protection/redos-builds.md#пакеты-обеих-редакций) |
+
 ## СМИ
 
 | Источник | Разделы |
