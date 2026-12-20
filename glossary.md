@@ -13,6 +13,9 @@
 
 ## Латиница (A–Z)
 
+- <a id="vbs"></a>**VBS** (Virtualization-based security). Механизм Windows, использующий аппаратную виртуализацию для изоляции критически важных компонентов безопасности. ➡️ [Защищённые варианты Windows](protection/windows-security.md)
+- <a id="hvci"></a>**HVCI** (Hypervisor-protected Code Integrity). Проверка целостности кода ядра Windows в изолированной среде виртуализации. ➡️ [Защищённые варианты Windows](protection/windows-security.md)
+
 - <a id="ipc"></a>**IPC** (Inter-Process Communication). Механизмы обмена данными между процессами одной ОС. Например, одна программа отправляет другой запрос на чтение файла. ➡️ [KasperskyOS](protection/kasperskyos.md)
 - <a id="mte"></a>**MTE** (Memory Tagging Extension). Аппаратное расширение для обнаружения ошибок обращения к памяти с помощью меток. ➡️ [GrapheneOS](protection/grapheneos.md)
 - <a id="verified-boot"></a>**Verified Boot** (проверенная загрузка). Проверка подлинности компонентов ОС при запуске устройства. ➡️ [GrapheneOS](protection/grapheneos.md)
