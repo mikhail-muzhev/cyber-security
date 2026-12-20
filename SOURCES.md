@@ -233,6 +233,15 @@
 
 ## Защищённые операционные системы
 
+Подробные разборы [GrapheneOS](protection/grapheneos.md#источники) и [KasperskyOS](protection/kasperskyos.md#источники) дополняют обзор.
+
+| Источник | Разделы |
+|---|---|
+| [GrapheneOS — функции](https://grapheneos.org/features) · [Руководство](https://grapheneos.org/usage) · [FAQ](https://grapheneos.org/faq) · [Установка](https://grapheneos.org/install/web) | [GrapheneOS](protection/grapheneos.md) |
+| [AOSP — безопасность](https://source.android.com/docs/security) · [Песочница](https://source.android.com/docs/security/app-sandbox) · [Auditor](https://attestation.app/about) | [GrapheneOS](protection/grapheneos.md) |
+| [KasperskyOS — микроядро](https://os.kaspersky.ru/technologies/microkernel/) · [KSS](https://os.kaspersky.ru/technologies/kaspersky-security-system/) · [Подход к безопасности](https://os.kaspersky.ru/why-kasperskyos/) · [FAQ](https://os.kaspersky.ru/faq-general/) | [KasperskyOS](protection/kasperskyos.md) |
+| [Тонкий клиент](https://os.kaspersky.ru/solutions/kaspersky-thin-client/) · [Community Edition SDK](https://os.kaspersky.ru/download-community-edition/) · [Сертификация](https://os.kaspersky.ru/soczialnye-seti/bezopasnost-na-urovne/) | [KasperskyOS](protection/kasperskyos.md) |
+
 | Источник | Разделы |
 |---|:-:|
 | **Astra Linux Special Edition** — [Варианты применения](https://astralinux.ru/products/astra-linux-special-edition/) · [Доступ по меткам](https://docs.astralinux.ru/latest/szi/szi/mac/) · [Ограничения для администратора](https://docs.astralinux.ru/latest/szi/szi/mic/) | [Защита · ОС](protection/secure-os.md#российские-ос) |
