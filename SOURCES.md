@@ -233,14 +233,9 @@
 
 ## Защищённые операционные системы
 
-Подробные разборы [GrapheneOS](protection/grapheneos.md#источники) и [KasperskyOS](protection/kasperskyos.md#источники) дополняют обзор.
+**Содержание раздела** · [Обзор](#обзор-операционных-систем) · [GrapheneOS и KasperskyOS](#grapheneos-и-kasperskyos) · [Windows](#защищённые-варианты-windows) · [Kali Linux](#kali-linux) · [Российские ОС](#российские-ос-debian-и-ubuntu) · [Сроки обновления](#сроки-обновления-ос) · [Сравнение редакций](#сравнение-редакций-ос) · [Сборки РЕД ОС](#даты-сборки-ред-ос) · [Сборки всех ОС](#сборки-исправленных-пакетов)
 
-| Источник | Разделы |
-|---|---|
-| [GrapheneOS — функции](https://grapheneos.org/features) · [Руководство](https://grapheneos.org/usage) · [FAQ](https://grapheneos.org/faq) · [Установка](https://grapheneos.org/install/web) | [GrapheneOS](protection/grapheneos.md) |
-| [AOSP — безопасность](https://source.android.com/docs/security) · [Песочница](https://source.android.com/docs/security/app-sandbox) · [Auditor](https://attestation.app/about) | [GrapheneOS](protection/grapheneos.md) |
-| [KasperskyOS — микроядро](https://os.kaspersky.ru/technologies/microkernel/) · [KSS](https://os.kaspersky.ru/technologies/kaspersky-security-system/) · [Подход к безопасности](https://os.kaspersky.ru/why-kasperskyos/) · [FAQ](https://os.kaspersky.ru/faq-general/) | [KasperskyOS](protection/kasperskyos.md) |
-| [Тонкий клиент](https://os.kaspersky.ru/solutions/kaspersky-thin-client/) · [Community Edition SDK](https://os.kaspersky.ru/download-community-edition/) · [Сертификация](https://os.kaspersky.ru/soczialnye-seti/bezopasnost-na-urovne/) | [KasperskyOS](protection/kasperskyos.md) |
+### Обзор операционных систем
 
 | Источник | Разделы |
 |---|:-:|
@@ -254,6 +249,34 @@
 | **GrapheneOS** — [Поддерживаемые устройства](https://grapheneos.org/faq#supported-devices) · [Ограничения для приложений](https://grapheneos.org/features) | [Защита · ОС](protection/secure-os.md) |
 | **OpenBSD** — [Платформы](https://www.openbsd.org/plat.html) · [Настройки по умолчанию](https://www.openbsd.org/security.html) · [Фильтр сетевых соединений PF](https://www.openbsd.org/faq/pf/) | [Защита · ОС](protection/secure-os.md) |
 | **KasperskyOS** — [Примеры устройств](https://os.kaspersky.ru/) · [Изоляция компонентов](https://os.kaspersky.ru/technologies/microkernel/) | [Защита · ОС](protection/secure-os.md) |
+
+### GrapheneOS и KasperskyOS
+
+Подробные разборы [GrapheneOS](protection/grapheneos.md#источники) и [KasperskyOS](protection/kasperskyos.md#источники).
+
+| Источник | Разделы |
+|---|---|
+| [GrapheneOS — функции](https://grapheneos.org/features) · [Руководство](https://grapheneos.org/usage) · [FAQ](https://grapheneos.org/faq) · [Установка](https://grapheneos.org/install/web) | [GrapheneOS](protection/grapheneos.md) |
+| [AOSP — безопасность](https://source.android.com/docs/security) · [Песочница](https://source.android.com/docs/security/app-sandbox) · [Auditor](https://attestation.app/about) | [GrapheneOS](protection/grapheneos.md) |
+| [Europol и Eurojust — цифровые доказательства](https://www.europol.europa.eu/cms/sites/default/files/documents/Common_Challenges_in_Cybercrime_2024.pdf) · [Заявление GrapheneOS о Франции](https://grapheneos.social/%40GrapheneOS/115584160910016309) · [Интервью Clubic](https://www.clubic.com/actualite-590299-l-etat-francais-a-menace-de-nous-poursuivre-et-il-propage-des-idees-entierement-fausses-grapheneos-s-explique.html) | [GrapheneOS и криминалистика](protection/grapheneos.md#почему-grapheneos-привлекает-внимание-правоохранительных-органов) |
+| [Notebookcheck — сообщения о Каталонии](https://www.notebookcheck.net/Catalan-cops-link-Google-Pixel-phones-to-organized-crime.1050210.0.html) · [Судебное дело United States v. Tunick](https://www.courtlistener.com/docket/71998357/united-states-v-tunick/) · [Ars Technica — обстоятельства дела](https://arstechnica.com/gadgets/2026/07/activist-charged-with-felony-after-giving-border-agent-duress-code-that-wiped-his-phone/) | [Примеры реакции властей](protection/grapheneos.md#что-происходило-в-разных-странах) |
+| [KasperskyOS — микроядро](https://os.kaspersky.ru/technologies/microkernel/) · [KSS](https://os.kaspersky.ru/technologies/kaspersky-security-system/) · [Подход к безопасности](https://os.kaspersky.ru/why-kasperskyos/) · [FAQ](https://os.kaspersky.ru/faq-general/) | [KasperskyOS](protection/kasperskyos.md) |
+| [Тонкий клиент](https://os.kaspersky.ru/solutions/kaspersky-thin-client/) · [Community Edition SDK](https://os.kaspersky.ru/download-community-edition/) · [Сертификация](https://os.kaspersky.ru/soczialnye-seti/bezopasnost-na-urovne/) | [KasperskyOS](protection/kasperskyos.md) |
+
+### Защищённые варианты Windows
+
+| Источник | Разделы |
+|---|---|
+| [Microsoft — Secured-core PC](https://learn.microsoft.com/en-us/windows/security/hardware-security/secured-core-pc) · [Security Baselines](https://learn.microsoft.com/en-us/windows/security/threat-protection/windows-security-baselines) · [Enterprise LTSC](https://learn.microsoft.com/windows/whats-new/ltsc/overview) · [IoT Enterprise](https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/commercialization/iot-ent-device-lockdown-features) | [Защищённая Windows](protection/windows-security.md) |
+| [BitLocker](https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/) · [HVCI](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/oem-hvci-enablement) · [Credential Guard](https://learn.microsoft.com/en-us/windows/security/identity-protection/credential-guard/) · [App Control](https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/appcontrol-and-applocker-overview) · [Sandbox](https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-overview) | [Механизмы Windows](protection/windows-security.md#основные-механизмы-защиты) |
+| [S mode](https://support.microsoft.com/en-us/windows/experience/platform-variants/windows-10-and-windows-11-in-s-mode-faq) · [Server Core](https://learn.microsoft.com/en-us/windows-server/administration/server-core/what-is-server-core) · [Secured-core server](https://learn.microsoft.com/en-us/windows-server/security/secured-core-server) | [Варианты Windows](protection/windows-security.md#какие-варианты-существуют) |
+
+### Kali Linux
+
+| Источник | Разделы |
+|---|---|
+| [Kali — назначение](https://www.kali.org/docs/introduction/what-is-kali-linux/) · [Debian](https://www.kali.org/docs/policy/kali-linux-relationship-with-debian/) · [Варианты установки](https://www.kali.org/get-kali/) · [Инструменты](https://www.kali.org/tools/) | [Kali Linux](protection/kali-linux.md) |
+| [Политика служб](https://www.kali.org/docs/policy/kali-linux-network-service-policy/) · [Пользователи](https://www.kali.org/docs/policy/kali-linux-user-policy/) · [Обновления](https://www.kali.org/docs/policy/kali-linux-security-update-policies/) · [Forensic Mode](https://www.kali.org/docs/general-use/kali-linux-forensics-mode/) · [Шифрованное хранилище](https://www.kali.org/docs/usb/usb-persistence-encryption/) | [Kali Linux](protection/kali-linux.md) |
 
 ### Российские ОС, Debian и Ubuntu
 
@@ -301,6 +324,13 @@
 |---|---|
 | [Теги RPM](https://rpm.org/docs/latest/manual/tags) · [Поля даты сборки и изменения файла в метаданных RPM](https://docs.pulpproject.org/pulp_rpm_client/RpmPackageResponse/) | [Методика](protection/redos-builds.md#источники-и-способ-проверки) |
 | [Зеркала РЕД ОС](https://redos.red-soft.ru/base/redos-7_3/7_3-administation/7_3-repo/7_3-create-repo/) · [Порядок публикации обновлений](https://redos.red-soft.ru/base/update/notification-about-updates-sert-redos/) · [Индексы и журналы](protection/update-editions-data.md#проверка-журналов-ред-ос) | [Все 28 файлов RPM](protection/redos-builds.md#пакеты-обеих-редакций) |
+
+### Сборки исправленных пакетов
+
+| Источник | Разделы |
+|---|---|
+| [Архив записей CVE](https://github.com/CVEProject/cvelistV5) · [Сведения о сборках Debian](https://buildinfos.debian.net/) · [Трекер Debian](https://security-tracker.debian.org/tracker/) · [Ubuntu](https://ubuntu.com/security/cves) · [Launchpad](https://launchpad.net/ubuntu) | [Интервалы и версии пакетов](protection/build-timing-data.md) |
+| [RPM BUILDTIME](https://rpm.org/docs/latest/manual/tags) · [Пакеты «Альта»](https://packages.altlinux.org/) · [Формат DEB и SOURCE_DATE_EPOCH](https://manpages.debian.org/bookworm/dpkg/dpkg-deb.1.en.html) | [Сравнение дат сборки](protection/build-timing.md) |
 
 ## СМИ
 
